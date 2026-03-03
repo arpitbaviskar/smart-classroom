@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: #fafafa;
+  color: #111;
+}
+#root { padding: 24px; }
+button { outline: none; }
+pre { white-space: pre-wrap; word-wrap: break-word; }
